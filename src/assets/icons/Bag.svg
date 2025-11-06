@@ -1,0 +1,20 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+<g id="Bag 2">
+<g id="Group 3">
+<mask id="mask0_3003_8416" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="5" y="0" width="10" height="9">
+<path id="Clip 2" fill-rule="evenodd" clip-rule="evenodd" d="M5.21094 0H14.2729V8.3057H5.21094V0Z" fill="currentColor"/>
+</mask>
+<g mask="url(#mask0_3003_8416)">
+<path id="Fill 1" fill-rule="evenodd" clip-rule="evenodd" d="M13.5229 8.306C13.1089 8.306 12.7729 7.97 12.7729 7.556V4.524C12.7729 2.857 11.4179 1.5 9.75094 1.5C8.93994 1.528 8.17994 1.808 7.60594 2.376C7.03194 2.945 6.71394 3.702 6.71094 4.509V7.556C6.71094 7.97 6.37494 8.306 5.96094 8.306C5.54694 8.306 5.21094 7.97 5.21094 7.556V4.524C5.21594 3.295 5.69094 2.161 6.54994 1.311C7.40794 0.46 8.55994 0.035 9.75394 0C12.2449 0 14.2729 2.03 14.2729 4.524V7.556C14.2729 7.97 13.9369 8.306 13.5229 8.306Z" fill="currentColor"/>
+</g>
+</g>
+<g id="Group 6">
+<mask id="mask1_3003_8416" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="4" width="20" height="16">
+<path id="Clip 5" fill-rule="evenodd" clip-rule="evenodd" d="M0 4.47461H19.4998V19.9996H0V4.47461Z" fill="currentColor"/>
+</mask>
+<g mask="url(#mask1_3003_8416)">
+<path id="Fill 4" fill-rule="evenodd" clip-rule="evenodd" d="M5.008 5.97461C3.074 5.97461 1.5 7.54661 1.5 9.47961V14.9956C1.5 16.9276 3.074 18.4996 5.008 18.4996H14.492C16.426 18.4996 18 16.9276 18 14.9956V9.47961C18 7.54661 16.426 5.97461 14.492 5.97461H5.008ZM14.492 19.9996H5.008C2.247 19.9996 0 17.7546 0 14.9956V9.47961C0 6.71961 2.247 4.47461 5.008 4.47461H14.492C17.254 4.47461 19.5 6.71961 19.5 9.47961V14.9956C19.5 17.7546 17.254 19.9996 14.492 19.9996Z" fill="currentColor"/>
+</g>
+</g>
+</g>
+</svg>
